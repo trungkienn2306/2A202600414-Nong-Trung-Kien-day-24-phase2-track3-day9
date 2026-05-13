@@ -1,0 +1,7 @@
+{
+  "status": "pending_human_labels",
+  "cohen_kappa": null,
+  "interpretation": "Kappa not computed because human_labels.csv still contains draft or blank labels.",
+  "num_labels": 0,
+  "required_action": "Fill human_winner with A, B, or tie and set is_draft to false before recomputing kappa."
+}

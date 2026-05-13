@@ -1,0 +1,11 @@
+﻿question_id,human_winner,confidence,is_draft,judge_suggestion,notes
+1,,,True,B,"Draft row for human review; fill human_winner with A, B, or tie before computing kappa."
+7,,,True,A,"Draft row for human review; fill human_winner with A, B, or tie before computing kappa."
+3,,,True,tie,"Draft row for human review; fill human_winner with A, B, or tie before computing kappa."
+2,,,True,B,"Draft row for human review; fill human_winner with A, B, or tie before computing kappa."
+4,,,True,B,"Draft row for human review; fill human_winner with A, B, or tie before computing kappa."
+5,,,True,B,"Draft row for human review; fill human_winner with A, B, or tie before computing kappa."
+6,,,True,B,"Draft row for human review; fill human_winner with A, B, or tie before computing kappa."
+8,,,True,B,"Draft row for human review; fill human_winner with A, B, or tie before computing kappa."
+9,,,True,tie,"Draft row for human review; fill human_winner with A, B, or tie before computing kappa."
+10,,,True,B,"Draft row for human review; fill human_winner with A, B, or tie before computing kappa."

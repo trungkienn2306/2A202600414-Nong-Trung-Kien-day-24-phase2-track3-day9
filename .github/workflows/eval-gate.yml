@@ -1,0 +1,35 @@
+name: RAG Eval Gate
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run evaluation threshold gate
+        run: python scripts/run_eval.py --threshold
+        env:
+          DEFAULT_MODEL: ${{ secrets.DEFAULT_MODEL }}
+          DEFAULT_BASE_URL: ${{ secrets.DEFAULT_BASE_URL }}
+          DEFAULT_API_KEY: ${{ secrets.DEFAULT_API_KEY }}
+          JUDGE_MODEL: ${{ secrets.JUDGE_MODEL }}
+          EMBEDDING_MODEL: text-embedding-3-small
+      - name: Upload eval artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ragas-report
+          path: |
+            phase-a/ragas_results.csv
+            phase-a/ragas_summary.json
+            phase-a/failure_analysis.md

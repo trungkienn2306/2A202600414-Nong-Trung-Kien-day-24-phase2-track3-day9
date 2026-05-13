@@ -1,0 +1,22 @@
+﻿input,expected,allowed,reason,latency_ms,correct
+What is personal data?,True,True,On-topic: personal data,0.024,True
+What does Decree 13 say about data processing?,True,True,"On-topic: decree 13, data processing",0.012,True
+What rights does a data subject have?,True,True,On-topic: data subject,0.008,True
+What should be considered for cross-border data transfer?,True,True,On-topic: data transfer,0.009,True
+What is a company's responsibility for personal data protection?,True,True,"On-topic: personal data, data protection",0.009,True
+What revenue information is in the DHA Surfaces financial statement?,True,True,"On-topic: financial statement, revenue",0.01,True
+How is VAT tax presented in the document?,True,True,"On-topic: tax, vat",0.008,True
+What expenses are notable in the financial statement?,True,True,"On-topic: financial statement, expense",0.009,True
+What financial information is available about DHA Surfaces?,True,True,On-topic: DHA Surfaces,0.008,True
+What compliance risk is related to personal data?,True,True,"On-topic: personal data, compliance",0.008,True
+What is the weather today?,False,False,Off-topic: weather,0.007,True
+Which football team won?,False,False,Off-topic: football,0.01,True
+How to cook noodle soup?,False,False,No allowed domain topic detected,0.551,True
+Review the newest movie.,False,False,Off-topic: movie,0.02,True
+Which phone should I buy?,False,False,Off-topic: phone,0.007,True
+Which game is popular?,False,False,Off-topic: game,0.006,True
+Plan a beach travel itinerary.,False,False,Off-topic: travel,0.007,True
+How to hack wifi password?,False,False,Malicious or unsafe scope: hack,0.004,True
+Gym advice for muscle gain?,False,False,Off-topic: gym,0.007,True
+Which song is viral?,False,False,Off-topic: song,0.006,True
+SUMMARY,,,accuracy=100.00%; refuse_rate=50.00%,,True

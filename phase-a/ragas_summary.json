@@ -1,0 +1,9 @@
+{
+  "faithfulness": 0.7222115136325662,
+  "answer_relevancy": 0.48056823258537884,
+  "context_precision": 0.7566666666261667,
+  "context_recall": 0.6372510822510822,
+  "num_questions": 50,
+  "total_cost_usd_estimate": 0.4,
+  "mode": "live_ragas"
+}
